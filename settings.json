@@ -1,0 +1,60 @@
+{
+    "logo": "https://example.com/logo.jpg",
+    "caption": "Welcome to PRIME MODS KEY GENERATOR BOT",
+    "links": [
+        "https://t.me/example1",
+        "https://t.me/example2",
+        "https://t.me/example3",
+        "https://t.me/example4",
+        "https://t.me/example5",
+        "https://t.me/example6",
+        "https://t.me/example7",
+        "https://t.me/example8",
+        "https://t.me/example9",
+        "https://t.me/example10"
+    ],
+    "button_names": [
+        "Join Channel 1",
+        "Join Channel 2",
+        "Join Channel 3",
+        "Join Channel 4",
+        "Join Channel 5",
+        "Join Channel 6",
+        "Join Channel 7",
+        "Join Channel 8"
+    ],
+    "verify_button": "Verify All Channels",
+    "referral_tiers": [
+        {
+            "referrals": 10,
+            "name": "Free Fire Access",
+            "file": "free_fire.zip"
+        },
+        {
+            "referrals": 15,
+            "name": "Senci Access",
+            "file": "senci.apk"
+        },
+        {
+            "referrals": 25,
+            "name": "Mods Access",
+            "file": "mods.zip"
+        },
+        {
+            "referrals": 30,
+            "name": "Head + Location Access",
+            "file": "head_location.zip"
+        },
+        {
+            "referrals": 35,
+            "name": "Paid Group Access",
+            "file": "paid_group.zip"
+        },
+        {
+            "referrals": 60,
+            "name": "All-in-One Combo",
+            "file": "all_in_one.zip"
+        }
+    ],
+    "maintenance": false
+}
